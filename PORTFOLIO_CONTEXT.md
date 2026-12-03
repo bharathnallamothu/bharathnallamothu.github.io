@@ -5,14 +5,14 @@ permalink: /portfolio-context/
 
 # Bharath Nallamothu: portfolio reference
 
-Last updated: December 2, 2026
+Last updated: December 3, 2026
 
 ## Professional profile
 
-**Principal AI Engineer** based in Lewisville, Texas, with 12+ years in software engineering. I build production AI agents and multi-agent systems for engineering research, manufacturing troubleshooting, enterprise assistance, and natural-language data access. My work spans model and tool orchestration, retrieval, evaluation, backend APIs, and the user interfaces that bring those pieces together.
+**Senior AI Engineer** based in Lewisville, Texas, with 12+ years in software engineering. I build production AI agents and multi-agent systems for engineering research, manufacturing troubleshooting, enterprise assistance, and natural-language data access. My work spans model and tool orchestration, retrieval, evaluation, backend APIs, and the user interfaces that bring those pieces together.
 
 - [Portfolio](https://iambharath.dev/)
-- [Current résumé (PDF)](https://iambharath.dev/bharath-nallamothu-principal-ai-engineer-resume.pdf)
+- [Current résumé (PDF)](https://iambharath.dev/bharath-nallamothu-senior-ai-engineer-resume.pdf)
 - [LinkedIn](https://www.linkedin.com/in/bharath-nallamothu-54664188/)
 - [Email](mailto:bharath.nallamothu@gmail.com)
 
@@ -20,7 +20,7 @@ Last updated: December 2, 2026
 
 | Organization or client | Role | Dates |
 | --- | --- | --- |
-| Toyota North America | Principal AI Engineer | Jul 2024 – Nov 2026 |
+| Toyota North America | Senior AI Engineer | Jul 2024 – Nov 2026 |
 | Verizon | AI Backend Engineer | Oct 2022 – Jul 2024 |
 | Novartis | Sr Software Developer | Oct 2020 – Oct 2022 |
 | Study Monitor | Sr Software Engineer – Lead | May 2018 – Oct 2020 |
